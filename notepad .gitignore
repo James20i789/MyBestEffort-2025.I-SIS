@@ -1,0 +1,17 @@
+# NetBeans
+nbproject/private/
+
+# Carpetas generadas
+build/
+dist/
+
+# Archivos compilados Java
+*.class
+
+# IDEs
+.vscode/
+.idea/
+
+# Sistema
+Thumbs.db
+.DS_Store
