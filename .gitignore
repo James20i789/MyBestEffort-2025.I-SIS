@@ -1,0 +1,18 @@
+# NetBeans y Ant
+/nbproject/private/
+/build/
+/build-reservas/
+/dist/
+*.class
+
+# Datos locales
+/venta.txt
+/reservas.tsv
+/reservas.tsv.lock
+/.reservas-*.tmp
+
+# IDE y sistema
+/.vscode/
+/.idea/
+.DS_Store
+Thumbs.db

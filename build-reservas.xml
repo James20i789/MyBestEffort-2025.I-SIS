@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="reservas" default="jar" basedir=".">
+    <property name="clases" location="build-reservas/classes"/>
+    <property name="clases.pruebas" location="build-reservas/test-classes"/>
+    <property name="jar" location="dist/reservas.jar"/>
+
+    <target name="compilar">
+        <delete dir="${clases}"/>
+        <mkdir dir="${clases}"/>
+        <javac srcdir="src" destdir="${clases}" includes="reservas/**/*.java"
+               release="21" encoding="UTF-8" includeantruntime="false"/>
+    </target>
+
+    <target name="jar" depends="compilar">
+        <mkdir dir="dist"/>
+        <delete file="${jar}"/>
+        <jar destfile="${jar}" basedir="${clases}">
+            <manifest>
+                <attribute name="Main-Class" value="reservas.Aplicacion"/>
+            </manifest>
+        </jar>
+    </target>
+
+    <target name="test" depends="jar">
+        <delete dir="${clases.pruebas}"/>
+        <mkdir dir="${clases.pruebas}"/>
+        <javac destdir="${clases.pruebas}" includes="reservas/**/*.java,MODEL/Reservas.java"
+               classpath="${clases}" release="21" encoding="UTF-8" includeantruntime="false">
+            <src path="src"/>
+            <src path="test"/>
+        </javac>
+        <java classname="reservas.PruebasReservas" fork="true" failonerror="true" timeout="60000">
+            <classpath>
+                <pathelement location="${clases}"/>
+                <pathelement location="${clases.pruebas}"/>
+            </classpath>
+            <arg file="${jar}"/>
+        </java>
+    </target>
+</project>
