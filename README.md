@@ -4,7 +4,7 @@ Aplicación de consola en Java para gestionar las reservas de Unión Grass Sinte
 
 ## Ejecutar
 
-Descarga `reservas.jar` desde [GitHub Releases](https://github.com/James20i789/MyBestEffort-2025.I-SIS/releases/latest). Requiere Java 21 o posterior. Configura `RESERVAS_USUARIO` y `RESERVAS_CLAVE` con tus propias credenciales. En Bash puedes hacerlo así:
+Descarga `reservas.jar` desde [GitHub Releases](https://github.com/James20i789/MyBestEffort-2025.I-SIS/releases/latest). Requiere Java 21 o posterior. Configura `RESERVAS_USUARIO` y `RESERVAS_CLAVE` con tus propias credenciales.
 
 ```bash
 read -r -p 'Usuario local: ' RESERVAS_USUARIO
