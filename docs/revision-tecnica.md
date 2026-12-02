@@ -26,3 +26,5 @@ La revisión parte del [commit original 0ee4641](https://github.com/James20i789/
 ## Verificación
 
 `ant -f build-reservas.xml test` compila desde cero y ejecuta ocho escenarios. Las pruebas lanzan el JAR distribuible y cubren acceso, CRUD tras reiniciar, validación y lotes interrumpidos, importación, datos corruptos, bloqueo entre procesos, fallos de escritura y más de cien reservas. [Pruebas](../test/reservas/PruebasReservas.java)
+
+Cada cambio en `main` pasa por la compilación y las pruebas de GitHub Actions. Una etiqueta de versión con prefijo `v` activa además la publicación del JAR producido por esa ejecución y su suma SHA-256. [Flujo de GitHub Actions](../.github/workflows/reservas.yml)
