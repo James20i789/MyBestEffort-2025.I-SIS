@@ -1,4 +1,4 @@
-# MyBestEffort · Reservas de canchas
+# MyBestEffort · Reservas de canchas - Cyber LAB | JAVA
 
 Aplicación de consola en Java para gestionar las reservas de Unión Grass Sintetic. El repositorio reúne la práctica original de NetBeans y una versión ejecutable que permite registrar, listar, actualizar y eliminar reservas. Cada reserva tiene un ID propio y se guarda en un archivo local. La aplicación valida fechas y turnos y evita reservar dos veces la misma cancha en el mismo horario.
 
