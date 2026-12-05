@@ -18,12 +18,20 @@ El archivo predeterminado es `reservas.tsv`. Para elegir otra ubicación, usa `R
 
 Para compilar y probar desde el código fuente, ejecuta `ant -f build-reservas.xml test` con un JDK 21 y Apache Ant. El JAR se genera en `dist/reservas.jar`. Consulta la [revisión técnica](docs/revision-tecnica.md).
 
-## Hecho por
+## AUTOR DEL REPOSITORIO
 
-<a href="https://github.com/James20i789">
-  <img src="https://avatars.githubusercontent.com/u/197356014?v=4" width="64" height="64" alt="Avatar de James Rios">
-</a>
+<table>
+  <tr>
+    <td align="center" valign="middle" width="120">
+      <a href="https://github.com/James20i789"><img src="https://avatars.githubusercontent.com/u/197356014?v=4" width="92" height="92" alt="Avatar de James Rios"></a>
+    </td>
+    <td valign="middle">
+      <strong><code> JamesRios</code></strong><br>
+     Programador en formación <strong> | Desarrollo de Prácticas de Laboratorio · 2025.I - Laboratorio. </strong>.
+      <br><br>
+      <a href="https://github.com/James20i789">@James20i789</a> · <a href="https://www.instagram.com/jamechouu.rs__/">Instagram</a> · <a href="https://web.facebook.com/james.alfredo.3979489/">Facebook</a>
+    </td>
+  </tr>
+</table>
 
-© 2026 **James Rios** · Desarrollo de Prácticas de Laboratorio · 2025.I
-
-Programador en desarrollo. [@James20i789 en GitHub](https://github.com/James20i789) · [Instagram](https://www.instagram.com/jamechouu.rs__/) · [Facebook](https://web.facebook.com/james.alfredo.3979489/)
+<sub>© 2026 James Rios</sub>
